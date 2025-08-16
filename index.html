@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ezhumalai Naga Vishnu</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div id="header">
+      <div class="container">
+        <nav>
+          <img src="images/logo.png" class="logo" />
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Features</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fas fa-times" onclick="closemenu()"></i>
+          </ul>
+          <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+          <p>Welcome to my site!</p>
+          <h1>
+            Hi, I'm <span>Ezhumalai <br />Naga Vishnu</span><br />a Full Stack
+            Developer.
+          </h1>
+        </div>
+      </div>
+    </div>
+    <!-- -----------about---------- -->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/user.jpeg" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              A passionate full-stack developer and recent EEE graduate with
+              expertise in MySQL, Express.js, React, Node.js, and Python. I love
+              building dynamic and user-friendly web applications with a strong
+              focus on performance and responsiveness. My hands-on experience in
+              Python and full-stack development allows me to create efficient
+              solutions.
+            </p>
+
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('education')">
+                Education
+              </p>
+              <p class="tab-links" onclick="opentab('skills')">Skills</p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+            </div>
+            <div class="tab-contents active-tab" id="education">
+              <ul>
+                <li>
+                  <h3>2021-2025</h3>
+                  <h4>
+                    Bachelor of Engineering (B.E) in Electrical and Electronics
+                    Engineering
+                  </h4>
+                  SSM Institute of Engineering and Technology, Dindigul.<br />Percentage
+                  - 78%
+                </li>
+                <li>
+                  <h3>2020-2021</h3>
+                  <h4>Class 12 (HSC)</h4>
+                  Anguvilas Higher Secondary School, Dindigul.<br />Percentage -
+                  77%
+                </li>
+                <li>
+                  <h3>2018-2019</h3>
+                  <h4>Class 10 (SSLC)</h4>
+                  Anguvilas Higher Secondary School, Dindigul.<br />Percentage -
+                  67%
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="skills">
+              <ul>
+                <li>
+                  <h3>Front-end:</h3>
+                  React.js | Bootstrap | HTML5 | CSS3 | Javascript
+                </li>
+                <li>
+                  <h3>Back-end & Data base:</h3>
+                  Express.js | Node.js | SǪL | Mongo DB
+                </li>
+                <li>
+                  <h3>Other Tools & Technologies:</h3>
+                  Design | MS Office | Python
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <h3>Oct-2024 to Mar-2025</h3>
+                  <h4>Web Developer - at Virtual Technologies, Dindigul.</h4>
+                  <br />Learned HTML, CSS, and JavaScript with React.js
+                  fundamentals simultaneously creating professional-looking web
+                  pages using Wix Studio, focusing on design and responsiveness.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ---------features---------------- -->
+    <div id="services">
+      <div class="container">
+        <p class="features">Features</p>
+        <h1 class="sub-title">What I do</h1>
+        <div class="services-list">
+          <div>
+            <i class="fas fa-code"></i>
+            <h2>Frontend Development</h2>
+            <p>
+              React, front-end, components, hooks, state management,
+              responsiveness, performance, JavaScript, CSS, JSX, Redux,
+              Tailwind, optimization, interactivity.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fas fa-crop-alt"></i>
+            <h2>Backend Development</h2>
+            <p>
+              Node.js, APIs, databases, postman, Express.js, business logics,
+              authentication, scalability, performance, security, optimization,
+              deployment, efficiency, reliability.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fab fa-app-store"></i>
+            <h2>Database Management</h2>
+            <p>
+              MySQL, Create, Read, Update, Delete, queries, database, tables,
+              indexes, relationships, transactions, normalization, security,
+              performance, scalability and MongoDB.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ----------projects------------ -->
+    <div id="projects">
+      <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="images/work-1.png" />
+            <div class="layer">
+              <h3>Portfolio</h3>
+              <p>
+                Developed a responsive and visually appealing portfolio website
+                using React with animations to showcase skills, projects, and
+                experience.
+              </p>
+              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/work-2.png" />
+            <div class="layer">
+              <h3>E-Commerce Website</h3>
+              <p>
+                Created a responsive, attractive eCommerce website using React,
+                SQL, Node.js, Express js, and animations for seamless shopping,
+                showcasing products, and enhancing user experience.
+              </p>
+              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/work-3.png" />
+            <div class="layer">
+              <h3>Library Management</h3>
+              <p>
+                Developed a responsive, efficient Library Management System
+                using React, Node.js, and MySQL to manage books, users, and
+                records seamlessly.
+              </p>
+              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ----------contact------------- -->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="fa-solid fa-envelope"></i> vnaga592@gmail.com</p>
+            <p><i class="fas fa-phone-square-alt"></i> +9184388 76798</p>
+            <div class="social-icons">
+              <a
+                href="https://www.linkedin.com/in/ezhumalai-naga-vishnu-s-b0644b228"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="mailto:vnaga592@gmail.com"
+                ><i class="fa-solid fa-envelope"></i
+              ></a>
+              <a href="https://github.com/Ezhumalainagavishnu"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <span class="material-symbols-outlined"></span>
+            </div>
+            <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+          </div>
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>
+          © 2025. All rights reserved <i class="fas fa-heart"></i> by
+          <span>Ezhumalai Naga Vishnu!</span>
+        </p>
+      </div>
+    </div>
+
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+      function closemenu() {
+        sidemeu.style.right = "-200px";
+      }
+    </script>
+    <script>
+      const scriptURL = "https://script.google.com/macros/s/AKfycbxaTILjVIAXkjO_mNnhxgKva8EDz1LWhhF4q_eAbd_GkoWLssna3zCELpSmz5LH5jTi/exec"; // add your own app script link here
+      const form = document.forms["submit-to-google-sheet"];
+      const msg = document.getElementById("msg");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => {
+            msg.innerHTML = "Message sent successfully";
+            setTimeout(function () {
+              msg.innerHTML = "";
+            }, 5000);
+            form.reset();
+          })
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>
